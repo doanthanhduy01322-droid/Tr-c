@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="stars"></div>
+    <div class="moon"></div>
+
+    <div class="cloud c1"></div>
+    <div class="cloud c2"></div>
+
+    <!-- ====================== -->
+    <!-- Trang 1 -->
+    <!-- ====================== -->
+
+    <section id="welcome" class="page active">
+
+        <h2>Có một món quà nhỏ dành cho Trúc ✨</h2>
+
+        <div class="gift-box" onclick="openGift()">
+
+            <div class="lid"></div>
+
+            <div class="box"></div>
+
+        </div>
+
+        <p>Chạm vào hộp quà 🎁</p>
+
+    </section>
+
+    <!-- ====================== -->
+    <!-- Trang 2 -->
+    <!-- ====================== -->
+
+    <section id="letterPage" class="page">
+
+        <div class="letter" onclick="openLetter()">
+
+            💌
+
+        </div>
+
+        <h2>Bấm vào phong thư</h2>
+
+        <div id="letterContent">
+
+            <h1>Happy Birthday 🎂</h1>
+
+            <p id="typing"></p>
+
+            <button onclick="showQR()">
+
+                Tiếp tục 💜
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ====================== -->
+    <!-- QR -->
+    <!-- ====================== -->
+
+    <section id="qrPage" class="page">
+
+        <h1>🎁</h1>
+
+        <h2>Điều bất ngờ tiếp theo</h2>
+
+        <p>
+
+            Món quà vẫn chưa kết thúc...
+
+            <br><br>
+
+            Hãy quét mã QR bên dưới nhé ❤️
+
+        </p>
+
+        <div class="qr-box">
+
+            <img src="images/qrcode.png" alt="QR Code">
+
+        </div>
+
+        <p>
+
+            📱 Quét liền không mất
+
+        </p>
+
+        <button onclick="showCake()">
+
+            Sau khi quét xong ➜
+
+        </button>
+
+    </section>
+
+    <!-- ====================== -->
+    <!-- Cake -->
+    <!-- ====================== -->
+
+    <section id="cakePage" class="page">
+
+        <h1>🎂</h1>
+
+        <h2>Happy Birthday</h2>
+
+        <p>
+
+            Lời chúc cuối cùng cho em❤️
+
+        </p>
+
+        <div class="cake" onclick="finish()">
+
+            🎂
+
+        </div>
+
+    </section>
+
+    <!-- ====================== -->
+    <!-- Finish -->
+    <!-- ====================== -->
+
+    <section id="finishPage" class="page">
+
+        <h1>💖</h1>
+
+        <h2>Chúc mừng sinh nhật!</h2>
+
+        <p>
+
+            Chúc em luôn thật nhiều sức khỏe và ngày càng xinh đẹp.
+
+            <br><br>
+
+            Luôn giữ nụ cười trên môi.
+
+            <br><br>
+
+            Mong rằng mọi điều tốt đẹp nhất
+
+            sẽ luôn đến với em.
+
+            <br><br>
+
+            Cảm ơn em vì đã xuất hiện.
+
+            ❤️
+
+        </p>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
